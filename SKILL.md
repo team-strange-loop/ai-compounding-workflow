@@ -1,13 +1,14 @@
 ---
-name: ai-compounding-workflow
-description: Use this when setting up or improving AI agent working habits, global AGENTS.md/CLAUDE.md/OpenCode instructions, context indexes, verification loops, delegation practices, or transcript-driven skill refinement based on Eugene Yan's "How to Work and Compound with AI" principles.
+name: shared-agent-principles
+description: Use this when aligning Codex, Claude Code, OpenCode, and other agent tools around one shared set of working principles, global instructions, context indexes, verification loops, delegation practices, or transcript-driven skill refinement based on Eugene Yan's "How to Work and Compound with AI" principles.
 ---
 
-# AI Compounding Workflow
+# Shared Agent Principles
 
-Use this skill to help a user turn repeated AI-agent collaboration patterns into
-durable context, instructions, skills, and verification loops. The goal is not a
-large one-time config. The goal is a small setup that compounds through use.
+Use this skill to help a user make multiple AI agent tools look at one shared
+set of working principles. The goal is not a large one-time config. The goal is
+a small, durable principle layer that Codex, Claude Code, OpenCode, and other
+agent tools can reuse.
 
 Core principles:
 

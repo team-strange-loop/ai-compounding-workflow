@@ -1,4 +1,4 @@
-# AI Compounding Workflow Principles
+# Shared Agent Principles
 
 Source: Eugene Yan, "How to Work and Compound with AI", May 2026.
 https://eugeneyan.com/writing/working-with-ai/
