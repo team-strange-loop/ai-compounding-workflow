@@ -100,8 +100,8 @@ When the user wants this pattern installed across Codex, Claude Code, and
 OpenCode, use:
 
 ```bash
-scripts/install-global-ai-compounding.sh --dry-run
-scripts/install-global-ai-compounding.sh
+scripts/install-shared-agent-principles.sh --dry-run
+scripts/install-shared-agent-principles.sh
 ```
 
 The script creates or appends a clearly marked managed block to:

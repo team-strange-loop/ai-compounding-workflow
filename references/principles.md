@@ -49,7 +49,7 @@ visible in the user's workflow.
 Use this as a starter block, then trim or adapt it to observed preferences.
 
 ```markdown
-<!-- ai-compounding-workflow:start -->
+<!-- shared-agent-principles:start -->
 ## AI Collaboration Loop
 
 - Treat context as infrastructure: inspect existing instructions, indexes,
@@ -69,7 +69,7 @@ Use this as a starter block, then trim or adapt it to observed preferences.
   at least once. Refine it from in-session corrections.
 - Close the loop: after meaningful corrections, update the relevant instruction,
   guide, or skill and prune conflicting rules.
-<!-- ai-compounding-workflow:end -->
+<!-- shared-agent-principles:end -->
 ```
 
 ## Project INDEX.md Template

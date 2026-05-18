@@ -7,7 +7,7 @@ replace_block=0
 usage() {
   cat <<'USAGE'
 Usage:
-  install-global-ai-compounding.sh [--dry-run] [--replace-block]
+  install-shared-agent-principles.sh [--dry-run] [--replace-block]
 
 Installs a small sourced AI collaboration instruction block into:
   ~/.agents/AGENTS.md
@@ -43,7 +43,7 @@ while [[ $# -gt 0 ]]; do
 done
 
 read -r -d '' BLOCK <<'BLOCK' || true
-<!-- ai-compounding-workflow:start -->
+<!-- shared-agent-principles:start -->
 ## AI Collaboration Loop
 
 - Treat context as infrastructure: inspect existing instructions, indexes, docs, scripts, and recent diffs before adding new rules.
@@ -54,7 +54,7 @@ read -r -d '' BLOCK <<'BLOCK' || true
 - Prefer deterministic checks first, then tests/evals/browser or human review when deterministic checks are insufficient.
 - For repeated workflows, propose a small skill after the workflow has been done at least once. Refine it from in-session corrections.
 - Close the loop: after meaningful corrections, update the relevant instruction, guide, or skill and prune conflicting rules.
-<!-- ai-compounding-workflow:end -->
+<!-- shared-agent-principles:end -->
 BLOCK
 
 run() {
@@ -75,7 +75,7 @@ install_block() {
   run mkdir -p "$dir"
 
   if [[ "$dry_run" -eq 1 ]]; then
-    if [[ -f "$target" ]] && grep -q '<!-- ai-compounding-workflow:start -->' "$target"; then
+    if [[ -f "$target" ]] && grep -q '<!-- shared-agent-principles:start -->' "$target"; then
       if [[ "$replace_block" -eq 1 ]]; then
         echo "dry-run: would replace managed block in $target"
       else
@@ -89,15 +89,15 @@ install_block() {
 
   touch "$target"
 
-  if grep -q '<!-- ai-compounding-workflow:start -->' "$target"; then
+  if grep -q '<!-- shared-agent-principles:start -->' "$target"; then
     if [[ "$replace_block" -ne 1 ]]; then
       echo "skip: managed block already exists in $target"
       return 0
     fi
     tmp="$(mktemp)"
     awk '
-      /<!-- ai-compounding-workflow:start -->/ {skip=1; next}
-      /<!-- ai-compounding-workflow:end -->/ {skip=0; next}
+      /<!-- shared-agent-principles:start -->/ {skip=1; next}
+      /<!-- shared-agent-principles:end -->/ {skip=0; next}
       skip != 1 {print}
     ' "$target" > "$tmp"
     mv "$tmp" "$target"

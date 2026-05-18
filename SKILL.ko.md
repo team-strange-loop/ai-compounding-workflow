@@ -92,8 +92,8 @@ Code, OpenCode와 다른 agent 도구들이 재사용할 수 있는 작고 지�
 Codex, Claude Code, OpenCode 전역에 이 원칙을 설치하려면:
 
 ```bash
-scripts/install-global-ai-compounding.sh --dry-run
-scripts/install-global-ai-compounding.sh
+scripts/install-shared-agent-principles.sh --dry-run
+scripts/install-shared-agent-principles.sh
 ```
 
 스크립트는 아래 파일에 관리 블록을 생성하거나 추가한다.
